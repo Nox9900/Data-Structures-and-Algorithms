@@ -1,4 +1,4 @@
-
+#include<bits/stdc++.h>
 
 struct TreeNode {
     int val;
@@ -16,8 +16,8 @@ public:
         int leftHeight = height(node->left, diameter);
         int rightHeight = height(node->right, diameter);
 
-        diameter = max(diameter, leftHeight + rightHeight);
-        return 1 + max(leftHeight, rightHeight);
+        diameter = std::max(diameter, leftHeight + rightHeight);
+        return 1 + std::max(leftHeight, rightHeight);
     }
     
     int diameterOfBinaryTree(TreeNode* root) {

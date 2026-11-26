@@ -1,4 +1,4 @@
-
+#include<bits/stdc++.h>
 
 /*
     SEARCH A 2D ARRAY
@@ -7,7 +7,7 @@
 
 class Solution {
 public:
-    bool searchMatrix(vector<vector<int>>& matrix, int target) {
+    bool searchMatrix(std::vector<std::vector<int>>& matrix, int target) {
         int m = matrix.size(), n=matrix[0].size();
         int left =0, right = m*n;
         while(left < right) {

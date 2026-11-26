@@ -1,4 +1,9 @@
 
+/*
+    SHUFFLE AN ARRAY
+    https://leetcode.com/problems/shuffle-the-array
+
+*/
 
 #include<bits/stdc++.h>
 using namespace std;

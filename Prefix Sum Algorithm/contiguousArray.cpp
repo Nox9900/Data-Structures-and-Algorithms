@@ -1,6 +1,11 @@
 #include<bits/stdc++.h>
 using namespace std;
 
+/*
+    CONTIGUOUS ARRAY
+    https://leetcode.com/problems/contiguous-array
+*/
+
 class SOlution {
 public:
     int findMaxLenght(vector<int>& nums) {

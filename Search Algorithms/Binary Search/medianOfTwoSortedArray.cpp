@@ -1,4 +1,4 @@
-
+#include<bits/stdc++.h>
 
 /*
     MEDIAN OF TWO SORTED ARRAY
@@ -7,7 +7,7 @@
 
 class Solution {
 public:
-    double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {
+    double findMedianSortedArrays(std::vector<int>& nums1, std::vector<int>& nums2) {
         if(nums1.size() > nums2.size())
             return findMedianSortedArrays(nums2, nums1);
 
@@ -26,8 +26,8 @@ public:
         
             if(maxLeft <= minRight1 && maxLeft1 <= minRight) {
                 if((m+n)%2 == 1)
-                    return max(maxLeft, maxLeft1);
-                return (max(maxLeft, maxLeft1) + min(minRight, minRight1)) / 2.0;
+                    return std::max(maxLeft, maxLeft1);
+                return (std::max(maxLeft, maxLeft1) + std::min(minRight, minRight1)) / 2.0;
             } else if(maxLeft > minRight1) {
                 right = i-1;
             }else {

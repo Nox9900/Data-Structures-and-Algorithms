@@ -1,3 +1,4 @@
+#include<bits/stdc++.h>
 
 /*
     INVERT BINARY TREE
@@ -17,7 +18,7 @@ class Solution {
 public:
     TreeNode* invertTree(TreeNode* root) {
         if(!root) return nullptr;
-        swap(root->left, root->right);
+        std::swap(root->left, root->right);
         invertTree(root->left);
         invertTree(root->right);
 

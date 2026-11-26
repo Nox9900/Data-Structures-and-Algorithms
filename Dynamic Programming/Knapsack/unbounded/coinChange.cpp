@@ -1,8 +1,8 @@
 #include<vector>
-
+using namespace std;
 /*
     COIN CHANGE
-    https://algomaster.io/practice/dsa-patterns?tab=am-150
+    https://leetcode.com/problems/coin-change/description/
 */
 
 class Solution {

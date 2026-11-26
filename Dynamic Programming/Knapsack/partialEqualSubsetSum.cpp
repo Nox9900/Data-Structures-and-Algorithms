@@ -1,5 +1,4 @@
-#include<vector>
-
+#include<bits/stdc++.h>
 
 /*
     PARTITION EQUAL SUBSET SUM
@@ -10,7 +9,7 @@
 class Solution {
 public:
 
-    bool canPartition(vector<int>& nums) {
+    bool canPartition(std::vector<int>& nums) {
         /*
         Divide the array into two parts such that the sum of elements in both 
         the arrays is equal.
@@ -22,7 +21,7 @@ public:
         for (int num : nums) totalSum += num;
         if (totalSum % 2 == 1) return false;
         int target = totalSum / 2;
-        vector<int> dp(target + 1, false);
+        std::vector<int> dp(target + 1, false);
         dp[0] = true;
 
         for (int num : nums) {
@@ -40,7 +39,7 @@ public:
 
 class Solution {
 public:
-    bool canPartition(vector<int>& nums) {int sum = 0;
+    bool canPartition(std::vector<int>& nums) {int sum = 0;
     int n = nums.size();
     for(int i: nums)
      sum += i;
@@ -50,7 +49,7 @@ public:
      
     int target = sum/2;
    
-    bitset<10001> bits(1);
+    std::bitset<10001> bits(1);
     for(int i : nums)
         bits = bits | (bits << i);
         

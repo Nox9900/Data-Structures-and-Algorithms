@@ -1,6 +1,11 @@
 #include<bits/stdc++.h>
 using namespace std;
 
+/*
+    DESIGN BROWSER HISTORY
+    https://leetcode.com/problems/design-browser-history
+*/
+
 class BrowserHistory {
     struct Node {
         string url;

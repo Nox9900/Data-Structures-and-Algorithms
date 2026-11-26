@@ -1,4 +1,4 @@
-
+#include<bits/stdc++.h>
 
 /*
     Kth Largest Element in a Array
@@ -7,16 +7,16 @@
 
 class Solution {
 public:
-    int findKthLargest(vector<int>& nums, int k) {
-        sort(nums.begin(), nums.end(), greater<int>());
+    int findKthLargest(std::vector<int>& nums, int k) {
+        std::sort(nums.begin(), nums.end(), std::greater<int>());
         return nums[k-1];
     }
 };
 
 class Solution {
 public:
-    int findKthLargest(vector<int>& nums, int k) {
-        priority_queue<int, vector<int>, greater<int>> minHeap;
+    int findKthLargest(std::vector<int>& nums, int k) {
+        std::priority_queue<int, std::vector<int>, std::greater<int>> minHeap;
 
         for(int& num : nums) {
             minHeap.push(num);
@@ -31,7 +31,7 @@ public:
 // optimal soluiton
 class Solution {
 public:
-    int findKthLargest(vector<int>& nums, int k) {
+    int findKthLargest(std::vector<int>& nums, int k) {
         int target = nums.size() - k;
         int left = 0, right = nums.size() - 1;
 
@@ -44,9 +44,9 @@ public:
 
             while (i <= gt) {
                 if (nums[i] < pivot)
-                    swap(nums[lt++], nums[i++]);
+                    std::swap(nums[lt++], nums[i++]);
                 else if (nums[i] > pivot)
-                    swap(nums[i], nums[gt--]);
+                    std::swap(nums[i], nums[gt--]);
                 else
                     i++;
             }
