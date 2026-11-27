@@ -3,6 +3,11 @@
 
 #include<bits/stdc++.h>
 
+/*
+    PERFECT SQUARES
+    https://leetcode.com/problems/perfect-squares/description/
+*/
+
 
 class Solution {
     public :
